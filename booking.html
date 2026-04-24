@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Stay | Palm Cove Goa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header id="header">
+    <div class="logo">Palm <span>Cove</span></div>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-cta active">Book Now</a>
+    </nav>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <section class="hero small-hero">
+    <div class="hero-content">
+      <div class="hero-tag">🌴 Reservations</div>
+      <h1>Book Your <em>Stay</em></h1>
+    </div>
+  </section>
+
+  <section class="booking-section">
+    <div class="booking-wrapper">
+      <div class="booking-info fade-up">
+        <span class="section-label">Why Book Direct</span>
+        <h3>Best Rate &<br>Personal Service</h3>
+        <p>Booking directly with us ensures the best available rate, flexible cancellation, and a warm personal welcome from our team.</p>
+        <div class="info-list">
+          <div class="info-item"><span class="info-icon">✓</span><span>Best rate guarantee</span></div>
+          <div class="info-item"><span class="info-icon">📞</span><span>+91 99887 76655 — 24/7</span></div>
+          <div class="info-item"><span class="info-icon">✉️</span><span>hello@palmcovegoa.com</span></div>
+          <div class="info-item"><span class="info-icon">🔄</span><span>Free cancellation up to 48 hrs</span></div>
+          <div class="info-item"><span class="info-icon">🎁</span><span>Complimentary welcome drink on arrival</span></div>
+        </div>
+      </div>
+
+      <div class="booking-form fade-up delay-1">
+        <h4>Check Availability</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="+91 00000 00000" />
+          </div>
+          <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option>1 Guest</option>
+              <option selected>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" />
+          </div>
+          <div class="form-group">
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" />
+          </div>
+        </div>
+        <div class="form-row single">
+          <div class="form-group">
+            <label for="roomType">Room Type</label>
+            <select id="roomType" onchange="calcPrice()">
+              <option value="3800">Garden Room — ₹3,800 / night</option>
+              <option value="6500">Ocean Suite — ₹6,500 / night</option>
+              <option value="11000">Palm Villa — ₹11,000 / night</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="price-preview" id="pricePreview">
+          <div>
+            <div class="lbl">Estimated Total</div>
+            <div class="nights" id="nightsLabel"></div>
+          </div>
+          <div class="amt" id="totalAmt"></div>
+        </div>
+
+        <div class="form-btns">
+          <button class="btn btn-outline" onclick="calcPrice()">Calculate Price</button>
+          <button class="btn btn-coral" onclick="sendWA()">Book via WhatsApp ↗</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo">Palm <span>Cove</span></span>
+        <p>A boutique tropical retreat on the pristine shores of South Goa.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms & Villas</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Accommodation</h5>
+        <ul>
+          <li><a href="rooms.html">Garden Room</a></li>
+          <li><a href="rooms.html">Ocean Suite</a></li>
+          <li><a href="rooms.html">Palm Villa</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <address>
+          Beach Road, Palolem<br />South Goa 403702<br /><br />
+          +91 99887 76655<br />hello@palmcovegoa.com
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Palm Cove Goa. All Rights Reserved.</p>
+      <p>Designed for the love of Goa.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919988776655" class="wa-float" target="_blank">💬</a>
+  <script src="js/script.js"></script>
+  <script>
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('checkin').min = today;
+    document.getElementById('checkout').min = today;
+    document.getElementById('checkin').addEventListener('change', function() {
+      document.getElementById('checkout').min = this.value;
+      calcPrice();
+    });
+    document.getElementById('checkout').addEventListener('change', calcPrice);
+
+    function calcPrice() {
+      const ci = new Date(document.getElementById('checkin').value);
+      const co = new Date(document.getElementById('checkout').value);
+      const rate = parseInt(document.getElementById('roomType').value);
+      const preview = document.getElementById('pricePreview');
+      if (!document.getElementById('checkin').value || !document.getElementById('checkout').value) return;
+      const nights = Math.round((co - ci) / (1000 * 3600 * 24));
+      if (nights <= 0) {
+        document.getElementById('nightsLabel').textContent = 'Check-out must be after check-in';
+        document.getElementById('totalAmt').textContent = '—';
+        preview.classList.add('show');
+        return;
+      }
+      document.getElementById('nightsLabel').textContent = nights + ' night' + (nights > 1 ? 's' : '');
+      document.getElementById('totalAmt').textContent = '₹' + (nights * rate).toLocaleString('en-IN');
+      preview.classList.add('show');
+    }
+
+    function sendWA() {
+      const name = document.getElementById('name').value.trim();
+      const ci   = document.getElementById('checkin').value;
+      const co   = document.getElementById('checkout').value;
+      const g    = document.getElementById('guests').value;
+      const sel  = document.getElementById('roomType');
+      const room = sel.options[sel.selectedIndex].text;
+      if (!name || !ci || !co) { alert('Please fill in name and dates first.'); return; }
+      const msg = encodeURIComponent(
+        `Booking Request — Palm Cove Goa\n\nName: ${name}\nRoom: ${room}\nCheck-in: ${ci}\nCheck-out: ${co}\nGuests: ${g}\n\nPlease confirm availability.`
+      );
+      window.open('https://wa.me/919988776655?text=' + msg, '_blank');
+    }
+  </script>
+</body>
+</html>

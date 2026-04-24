@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Palm Cove Goa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header id="header">
+    <div class="logo">Palm <span>Cove</span></div>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-cta">Book Now</a>
+    </nav>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <section class="hero small-hero">
+    <div class="hero-content">
+      <div class="hero-tag">📸 Visual Tour</div>
+      <h1>Our <em>Gallery</em></h1>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <div class="gallery-header">
+      <div>
+        <span class="section-label">Resort Moments</span>
+        <h2 class="section-title">Life at Palm Cove</h2>
+      </div>
+      <a href="booking.html" class="btn">Book a Stay</a>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=80" alt="Beach" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Sea" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=700&q=80" alt="Pool" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=80" alt="Room" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Dining" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&q=80" alt="Spa" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+      <div class="g-item" onclick="openLb('https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=1200&q=90')">
+        <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=700&q=80" alt="Villa" loading="lazy" />
+        <div class="g-overlay"><span>⊕</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo">Palm <span>Cove</span></span>
+        <p>A boutique tropical retreat on the pristine shores of South Goa.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms & Villas</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Accommodation</h5>
+        <ul>
+          <li><a href="rooms.html">Garden Room</a></li>
+          <li><a href="rooms.html">Ocean Suite</a></li>
+          <li><a href="rooms.html">Palm Villa</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <address>
+          Beach Road, Palolem<br />South Goa 403702<br /><br />
+          +91 99887 76655<br />hello@palmcovegoa.com
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Palm Cove Goa. All Rights Reserved.</p>
+      <p>Designed for the love of Goa.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLb()">
+    <div class="lightbox-close" onclick="closeLb()">✕</div>
+    <img id="lb-img" src="" alt="" />
+  </div>
+
+  <a href="https://wa.me/919988776655" class="wa-float" target="_blank">💬</a>
+  <script src="js/script.js"></script>
+  <script>
+    function openLb(src) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLb() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>
